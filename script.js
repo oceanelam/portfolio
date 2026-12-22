@@ -69,7 +69,8 @@
           contactEmailMono: 'Direct Email',
           contactLinkedinMono: 'LinkedIn Network',
           contactCvMono: 'Curriculum Vitae',
-          contactCvText: 'Download Resume (PDF) ↓'
+          contactCvText: 'Download Resume (PDF) ↓',
+          contactCvUrl: './my_cv/cv_lam_oceane_english.pdf?v=20261222'
         },
         fr: {
           navTitle: 'Projets Sélectionnés',
@@ -129,7 +130,8 @@
           contactEmailMono: 'Email direct',
           contactLinkedinMono: 'Réseau LinkedIn',
           contactCvMono: 'Curriculum Vitae',
-          contactCvText: 'Télécharger mon CV (PDF) ↓'
+          contactCvText: 'Télécharger mon CV (PDF) ↓',
+          contactCvUrl: './my_cv/cv_lam_oceane_fr.pdf?v=20261222'
         }
       };
 
@@ -147,7 +149,7 @@
             date: 'Master 2 : ESILV Paris',
             tags: ['Master 2 Creative Tech', 'Iterative Prototyping', 'Project-Based Learning', 'Video Editing', 'Sports & Discipline'],
             pdf: {
-              url: './my_cv/cv_lam_oceane_fr.pdf?v=20261120',
+              url: './my_cv/cv_lam_oceane_english.pdf?v=20261222',
               label: 'Download CV (PDF) ↓'
             },
             text: `I am currently an **engineering student** in my first year of a Master’s degree in **Creative Technology**, a multidisciplinary curriculum blending **software development**, **emerging technology**, and **creative design**.
@@ -162,7 +164,7 @@ Beyond academics, I cultivate a strong creative and physical discipline through 
             date: 'Master 2 : ESILV Paris',
             tags: ['Master 2 Creative Tech', 'Prototypage Itératif', 'Pédagogie par Projet', 'Montage Vidéo', 'Sport & Discipline'],
             pdf: {
-              url: './my_cv/cv_lam_oceane_fr.pdf?v=20261120',
+              url: './my_cv/cv_lam_oceane_fr.pdf?v=20261222',
               label: 'Télécharger le CV (PDF) ↓'
             },
             text: `Je suis actuellement **étudiante ingénieure** en première année de Master en **Creative Technology**, un cursus pluridisciplinaire alliant **développement logiciel**, **technologies émergentes** et **design créatif**.
@@ -1293,6 +1295,7 @@ La maîtrise de la **théorie des couleurs**, de l'harmonie des palettes et de l
         }
         const cCv = $('#contact-cv');
         if (cCv) {
+          cCv.href = t.contactCvUrl;
           cCv.innerHTML = `<span class="mono">${t.contactCvMono}</span>${t.contactCvText}`;
         }
 
